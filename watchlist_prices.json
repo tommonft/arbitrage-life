@@ -1846,6 +1846,16 @@
         "return": "2026-12-31",
         "airline": "BA",
         "via": "travelpayouts"
+      },
+      {
+        "date": "2026-12-17T11:56:46.584167",
+        "price": 885,
+        "currency": "EUR",
+        "route": "PRG→CMB",
+        "depart": "2026-12-22",
+        "return": "2026-12-31",
+        "airline": "BA",
+        "via": "travelpayouts"
       }
     ],
     "last_alert": {
