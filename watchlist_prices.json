@@ -1876,10 +1876,20 @@
         "return": "2026-12-31",
         "airline": "BA",
         "via": "travelpayouts"
+      },
+      {
+        "date": "2026-12-18T11:38:45.848344",
+        "price": 885,
+        "currency": "EUR",
+        "route": "PRG→CMB",
+        "depart": "2026-12-22",
+        "return": "2026-12-31",
+        "airline": "BA",
+        "via": "travelpayouts"
       }
     ],
     "last_alert": {
-      "date": "2026-12-15T10:59:50.943131",
+      "date": "2026-12-18T11:38:46.496039",
       "price": 885
     }
   },
@@ -1933,6 +1943,16 @@
         "depart": "2026-12-18",
         "return": "2026-12-30",
         "airline": "Austrian",
+        "via": "google_flights"
+      },
+      {
+        "date": "2026-12-18T11:39:10.467946",
+        "price": 1298,
+        "currency": "EUR",
+        "route": "VIE→CMB",
+        "depart": "2026-12-18",
+        "return": "2027-01-02",
+        "airline": "Qatar Airways",
         "via": "google_flights"
       }
     ]
