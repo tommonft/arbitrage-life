@@ -1866,6 +1866,16 @@
         "return": "2026-12-31",
         "airline": "BA",
         "via": "travelpayouts"
+      },
+      {
+        "date": "2026-12-18T01:01:09.650643",
+        "price": 885,
+        "currency": "EUR",
+        "route": "PRG→CMB",
+        "depart": "2026-12-22",
+        "return": "2026-12-31",
+        "airline": "BA",
+        "via": "travelpayouts"
       }
     ],
     "last_alert": {
@@ -1913,6 +1923,16 @@
         "depart": "2026-12-23",
         "return": "2027-01-05",
         "airline": "SalamAir",
+        "via": "google_flights"
+      },
+      {
+        "date": "2026-12-18T01:01:34.128492",
+        "price": 1339,
+        "currency": "EUR",
+        "route": "VIE→CMB",
+        "depart": "2026-12-18",
+        "return": "2026-12-30",
+        "airline": "Austrian",
         "via": "google_flights"
       }
     ]
