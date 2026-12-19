@@ -1,28 +1,5 @@
 [
   {
-    "id": "tp_PRG_ROM_2027-01-20_2027-01-22_43",
-    "route": "PRG → ROM — €43 RT (FR, 2027-01-20 to 2027-01-22)",
-    "type": "flight",
-    "url": "https://www.aviasales.com/search/PRG2001ROM22011?t=FR18004563001800462900000110PRGCIA18006390001800645600000110CIAPRG_fbd7e97ed068590a9e6db736f57ec259_3817&search_date=15122026&expected_price_uuid=01a27910-1d55-8030-a96e-fcd715f18497&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hHYcr1FRqFk59ltD44w6qA&expected_price_source=share&expected_price_currency=eur&expected_price=43",
-    "source": "Travelpayouts",
-    "score": 5,
-    "tags": [
-      "PRG/VIE/BUD",
-      "PRG_ANY"
-    ],
-    "price": 43,
-    "currency": "€",
-    "savings": 0,
-    "airline": "FR",
-    "dates": "2027-01-20 → 2027-01-22",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-11T05:54:15.209576",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Price: €43 · Airline: FR · Depart: 2027-01-20 · Return: 2027-01-22",
-    "dead": false
-  },
-  {
     "id": "tp_VIE_MIL_2027-02-11_2027-02-14_36",
     "route": "VIE → MIL — €36 RT (FR, 2027-02-11 to 2027-02-14)",
     "type": "flight",
@@ -40,7 +17,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-11T23:34:15.621953",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: FR · Depart: 2027-02-11 · Return: 2027-02-14",
     "dead": false
   },
@@ -63,7 +40,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: W4 · Depart: 2027-01-12 · Return: 2027-01-15",
     "dead": false
   },
@@ -86,7 +63,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: FR · Depart: 2027-02-17 · Return: 2027-02-19",
     "dead": false
   },
@@ -109,7 +86,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €51 · Airline: FR · Depart: 2027-02-17 · Return: 2027-02-20",
     "dead": false
   },
@@ -132,7 +109,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €59 · Airline: W4 · Depart: 2027-02-16 · Return: 2027-02-19",
     "dead": false
   },
@@ -154,7 +131,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €87 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-22",
     "dead": false
   },
@@ -176,7 +153,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-12T14:50:46.882479",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: FR · Depart: 2027-01-13 · Return: 2027-01-14",
     "dead": false
   },
@@ -199,7 +176,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €88 · Airline: FR · Depart: 2026-12-23 · Return: 2026-12-23",
     "dead": false
   },
@@ -222,7 +199,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: QS · Depart: 2026-12-23 · Return: 2026-12-25",
     "dead": false
   },
@@ -245,7 +222,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €38 · Airline: FR · Depart: 2027-01-11 · Return: 2027-01-18",
     "dead": false
   },
@@ -268,7 +245,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: U2 · Depart: 2027-01-22 · Return: 2027-01-23",
     "dead": false
   },
@@ -291,7 +268,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: W9 · Depart: 2027-02-02 · Return: 2027-02-09",
     "dead": false
   },
@@ -313,7 +290,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €95 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-24",
     "dead": false
   },
@@ -335,7 +312,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: U2 · Depart: 2027-01-15 · Return: 2027-01-18",
     "dead": false
   },
@@ -357,7 +334,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-15",
     "dead": false
   },
@@ -379,7 +356,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €85 · Airline: FR · Depart: 2027-02-01 · Return: 2027-02-07",
     "dead": false
   },
@@ -401,7 +378,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €40 · Airline: FR · Depart: 2026-12-29 · Return: 2027-01-06",
     "dead": false
   },
@@ -423,7 +400,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: W6 · Depart: 2026-12-25 · Return: 2027-01-20",
     "dead": false
   },
@@ -445,7 +422,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W6 · Depart: 2026-12-20 · Return: 2026-12-21",
     "dead": false
   },
@@ -467,7 +444,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W4 · Depart: 2026-12-22 · Return: 2026-12-25",
     "dead": false
   },
@@ -489,7 +466,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: FR · Depart: 2027-01-08 · Return: 2027-01-11",
     "dead": false
   },
@@ -511,7 +488,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-14",
     "dead": false
   },
@@ -533,7 +510,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T06:26:53.921771",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: FR · Depart: 2027-01-08 · Return: 2027-01-10",
     "dead": false
   },
@@ -556,7 +533,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €85 · Airline: MW · Depart: 2026-12-22 · Return: 2026-12-23",
     "dead": false
   },
@@ -579,7 +556,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €86 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-27",
     "dead": false
   },
@@ -602,7 +579,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €91 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-23",
     "dead": false
   },
@@ -625,7 +602,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: MW · Depart: 2027-01-01 · Return: 2027-01-08",
     "dead": false
   },
@@ -648,7 +625,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: MW · Depart: 2027-01-15 · Return: 2027-01-17",
     "dead": false
   },
@@ -671,7 +648,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: FR · Depart: 2027-02-01 · Return: 2027-02-08",
     "dead": false
   },
@@ -693,7 +670,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €97 · Airline: FR · Depart: 2026-12-23 · Return: 2026-12-30",
     "dead": false
   },
@@ -715,7 +692,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: MW · Depart: 2027-01-14 · Return: 2027-01-18",
     "dead": false
   },
@@ -737,7 +714,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €42 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-23",
     "dead": false
   },
@@ -759,7 +736,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: FR · Depart: 2027-01-01 · Return: 2027-01-05",
     "dead": false
   },
@@ -781,7 +758,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-16",
     "dead": false
   },
@@ -803,7 +780,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €63 · Airline: FR · Depart: 2027-01-17 · Return: 2027-01-18",
     "dead": false
   },
@@ -825,7 +802,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €68 · Airline: FR · Depart: 2027-02-04 · Return: 2027-02-11",
     "dead": false
   },
@@ -847,7 +824,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €72 · Airline: MW · Depart: 2027-02-20 · Return: 2027-02-27",
     "dead": false
   },
@@ -869,7 +846,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €78 · Airline: FR · Depart: 2027-02-06 · Return: 2027-02-07",
     "dead": false
   },
@@ -891,7 +868,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €79 · Airline: FR · Depart: 2027-02-12 · Return: 2027-02-21",
     "dead": false
   },
@@ -913,7 +890,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: W4 · Depart: 2026-12-31 · Return: 2027-01-03",
     "dead": false
   },
@@ -935,7 +912,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: FR · Depart: 2026-12-19 · Return: 2027-01-02",
     "dead": false
   },
@@ -957,7 +934,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €49 · Airline: FR · Depart: 2026-12-28 · Return: 2027-01-03",
     "dead": false
   },
@@ -979,7 +956,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: FR · Depart: 2026-12-22 · Return: 2026-12-28",
     "dead": false
   },
@@ -1001,7 +978,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €28 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-25",
     "dead": false
   },
@@ -1023,7 +1000,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: W4 · Depart: 2027-01-13 · Return: 2027-01-17",
     "dead": false
   },
@@ -1045,7 +1022,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: W6 · Depart: 2027-02-13 · Return: 2027-02-18",
     "dead": false
   },
@@ -1067,7 +1044,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: W6 · Depart: 2027-02-25 · Return: 2027-03-01",
     "dead": false
   },
@@ -1089,7 +1066,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-13T23:50:01.668514",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: W6 · Depart: 2027-02-14 · Return: 2027-02-26",
     "dead": false
   },
@@ -1112,7 +1089,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €40 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-18",
     "dead": false
   },
@@ -1135,7 +1112,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €59 · Airline: FR · Depart: 2027-02-20 · Return: 2027-02-22",
     "dead": false
   },
@@ -1158,7 +1135,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €68 · Airline: FR · Depart: 2027-02-11 · Return: 2027-02-14",
     "dead": false
   },
@@ -1180,7 +1157,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €38 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-24",
     "dead": false
   },
@@ -1202,7 +1179,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €39 · Airline: FR · Depart: 2027-02-02 · Return: 2027-02-03",
     "dead": false
   },
@@ -1224,7 +1201,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-14T14:10:49.588021",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: W6 · Depart: 2026-12-24 · Return: 2026-12-28",
     "dead": false
   },
@@ -1247,7 +1224,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €75 · Airline: FR · Depart: 2026-12-30 · Return: 2027-01-06",
     "dead": false
   },
@@ -1270,7 +1247,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €88 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-20",
     "dead": false
   },
@@ -1293,7 +1270,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: QS · Depart: 2026-12-19 · Return: 2026-12-21",
     "dead": false
   },
@@ -1316,7 +1293,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: U2 · Depart: 2027-01-23 · Return: 2027-01-25",
     "dead": false
   },
@@ -1339,7 +1316,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: U2 · Depart: 2027-01-29 · Return: 2027-01-31",
     "dead": false
   },
@@ -1362,7 +1339,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: W4 · Depart: 2027-01-18 · Return: 2027-01-20",
     "dead": false
   },
@@ -1385,7 +1362,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €55 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-24",
     "dead": false
   },
@@ -1408,7 +1385,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €42 · Airline: U2 · Depart: 2027-02-12 · Return: 2027-02-15",
     "dead": false
   },
@@ -1431,7 +1408,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: FR · Depart: 2027-02-11 · Return: 2027-02-19",
     "dead": false
   },
@@ -1454,7 +1431,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €70 · Airline: FR · Depart: 2027-02-26 · Return: 2027-02-28",
     "dead": false
   },
@@ -1476,7 +1453,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €87 · Airline: FR · Depart: 2026-12-29 · Return: 2027-01-02",
     "dead": false
   },
@@ -1498,7 +1475,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €95 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-21",
     "dead": false
   },
@@ -1520,7 +1497,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €103 · Airline: FR · Depart: 2026-12-28 · Return: 2027-01-01",
     "dead": false
   },
@@ -1542,7 +1519,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €105 · Airline: MW · Depart: 2026-12-26 · Return: 2027-01-06",
     "dead": false
   },
@@ -1564,7 +1541,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €106 · Airline: FR · Depart: 2026-12-31 · Return: 2027-01-02",
     "dead": false
   },
@@ -1586,7 +1563,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-17",
     "dead": false
   },
@@ -1608,7 +1585,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €38 · Airline: MW · Depart: 2027-02-05 · Return: 2027-02-07",
     "dead": false
   },
@@ -1630,7 +1607,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €51 · Airline: FR · Depart: 2027-02-22 · Return: 2027-02-24",
     "dead": false
   },
@@ -1652,7 +1629,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €55 · Airline: MW · Depart: 2027-02-25 · Return: 2027-03-03",
     "dead": false
   },
@@ -1674,7 +1651,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €79 · Airline: FR · Depart: 2027-02-04 · Return: 2027-02-07",
     "dead": false
   },
@@ -1696,7 +1673,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: W6 · Depart: 2026-12-25 · Return: 2027-01-03",
     "dead": false
   },
@@ -1718,7 +1695,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: W6 · Depart: 2026-12-25 · Return: 2027-01-08",
     "dead": false
   },
@@ -1740,7 +1717,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-21",
     "dead": false
   },
@@ -1762,7 +1739,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: FR · Depart: 2026-12-22 · Return: 2026-12-22",
     "dead": false
   },
@@ -1784,7 +1761,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-15T11:28:58.898970",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €29 · Airline: W6 · Depart: 2027-01-21 · Return: 2027-01-23",
     "dead": false
   },
@@ -1807,7 +1784,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €82 · Airline: W9 · Depart: 2026-12-24 · Return: 2026-12-27",
     "dead": false
   },
@@ -1830,7 +1807,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €49 · Airline: U2 · Depart: 2027-01-15 · Return: 2027-01-18",
     "dead": false
   },
@@ -1853,7 +1830,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: W4 · Depart: 2027-01-13 · Return: 2027-01-16",
     "dead": false
   },
@@ -1876,7 +1853,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: FR · Depart: 2027-01-24 · Return: 2027-01-25",
     "dead": false
   },
@@ -1899,7 +1876,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €61 · Airline: W4 · Depart: 2027-02-18 · Return: 2027-02-20",
     "dead": false
   },
@@ -1921,7 +1898,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €61 · Airline: FR · Depart: 2026-12-22 · Return: 2026-12-24",
     "dead": false
   },
@@ -1943,7 +1920,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €91 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-21",
     "dead": false
   },
@@ -1965,7 +1942,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-16",
     "dead": false
   },
@@ -1987,7 +1964,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: FR · Depart: 2027-01-09 · Return: 2027-01-10",
     "dead": false
   },
@@ -2009,7 +1986,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2027-01-10 · Return: 2027-01-15",
     "dead": false
   },
@@ -2031,7 +2008,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €49 · Airline: FR · Depart: 2027-01-01 · Return: 2027-01-08",
     "dead": false
   },
@@ -2053,7 +2030,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-24",
     "dead": false
   },
@@ -2075,7 +2052,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: FR · Depart: 2027-01-08 · Return: 2027-01-10",
     "dead": false
   },
@@ -2097,7 +2074,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: MW · Depart: 2027-01-07 · Return: 2027-01-09",
     "dead": false
   },
@@ -2119,7 +2096,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €67 · Airline: FR · Depart: 2027-02-26 · Return: 2027-02-28",
     "dead": false
   },
@@ -2141,7 +2118,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: W4 · Depart: 2026-12-28 · Return: 2027-01-12",
     "dead": false
   },
@@ -2163,7 +2140,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €38 · Airline: W4 · Depart: 2026-12-31 · Return: 2027-01-15",
     "dead": false
   },
@@ -2185,7 +2162,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €40 · Airline: W4 · Depart: 2026-12-28 · Return: 2027-01-15",
     "dead": false
   },
@@ -2207,7 +2184,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €44 · Airline: FR · Depart: 2026-12-24 · Return: 2027-01-04",
     "dead": false
   },
@@ -2229,7 +2206,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: W6 · Depart: 2026-12-31 · Return: 2027-01-04",
     "dead": false
   },
@@ -2251,7 +2228,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: W6 · Depart: 2026-12-29 · Return: 2027-01-08",
     "dead": false
   },
@@ -2273,7 +2250,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €27 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-19",
     "dead": false
   },
@@ -2295,7 +2272,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: W4 · Depart: 2027-02-01 · Return: 2027-02-04",
     "dead": false
   },
@@ -2317,7 +2294,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €39 · Airline: W6 · Depart: 2027-02-07 · Return: 2027-02-08",
     "dead": false
   },
@@ -2339,7 +2316,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €39 · Airline: W6 · Depart: 2027-02-14 · Return: 2027-02-16",
     "dead": false
   },
@@ -2361,7 +2338,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T05:59:01.338350",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: W6 · Depart: 2027-02-07 · Return: 2027-02-14",
     "dead": false
   },
@@ -2384,7 +2361,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2026-12-31 · Return: 2027-01-07",
     "dead": false
   },
@@ -2407,7 +2384,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €63 · Airline: MW · Depart: 2026-12-31 · Return: 2027-01-04",
     "dead": false
   },
@@ -2430,7 +2407,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €101 · Airline: W4 · Depart: 2026-12-20 · Return: 2026-12-24",
     "dead": false
   },
@@ -2453,7 +2430,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €102 · Airline: EW · Depart: 2026-12-30 · Return: 2027-01-07",
     "dead": false
   },
@@ -2476,7 +2453,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €41 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-27",
     "dead": false
   },
@@ -2499,7 +2476,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: W4 · Depart: 2027-01-22 · Return: 2027-01-22",
     "dead": false
   },
@@ -2522,7 +2499,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: FR · Depart: 2027-02-24 · Return: 2027-02-26",
     "dead": false
   },
@@ -2544,7 +2521,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €31 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-25",
     "dead": false
   },
@@ -2566,7 +2543,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-24",
     "dead": false
   },
@@ -2588,7 +2565,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: FR · Depart: 2027-01-22 · Return: 2027-01-23",
     "dead": false
   },
@@ -2610,7 +2587,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: FR · Depart: 2027-01-22 · Return: 2027-01-24",
     "dead": false
   },
@@ -2632,7 +2609,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €41 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-27",
     "dead": false
   },
@@ -2654,7 +2631,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €42 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-17",
     "dead": false
   },
@@ -2676,7 +2653,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: MW · Depart: 2027-01-23 · Return: 2027-01-28",
     "dead": false
   },
@@ -2698,7 +2675,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €49 · Airline: FR · Depart: 2026-12-29 · Return: 2027-01-03",
     "dead": false
   },
@@ -2720,7 +2697,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €59 · Airline: W4 · Depart: 2026-12-25 · Return: 2026-12-28",
     "dead": false
   },
@@ -2742,7 +2719,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €60 · Airline: FR · Depart: 2026-12-26 · Return: 2026-12-27",
     "dead": false
   },
@@ -2764,7 +2741,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €27 · Airline: W6 · Depart: 2027-02-04 · Return: 2027-02-05",
     "dead": false
   },
@@ -2786,7 +2763,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-16T17:16:49.046911",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €42 · Airline: W4 · Depart: 2027-02-05 · Return: 2027-02-09",
     "dead": false
   },
@@ -2808,7 +2785,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Express has spent the last few years turning its premium travel cards into coupon books – piling on statement credits for everything from hotels to fitness to dining, then &#8230; Continued",
     "dead": false
   },
@@ -2831,7 +2808,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Lufthansa First Class is one of those points and miles bucket list items that I thought I&#8217;d missed out on forever. Earlier this year, the German airline stopped releasing last-minute &#8230; Con",
     "dead": false
   },
@@ -2851,7 +2828,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "CIT Bank is offering a bonus .35% boost for new and existing CIT Bank customers when you apply promo code CITBOOST. Enrollment required",
     "dead": false
   },
@@ -2871,7 +2848,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "According to documents sighted by WSJ Uber is in talks with banks to launch a new Uber credit card. Previously Uber partnered with Barclays for the Barclaycard Uber Credit Card, this card was launched",
     "dead": false
   },
@@ -2891,7 +2868,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Costco is selling a $100 inKind giftcard for $69.99",
     "dead": false
   },
@@ -2911,7 +2888,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Google Play: Save on gift cards for Starbucks, Instacart, Home Depot, Lowe's, Uber, Lyft, Chipotle, Hotels.com, Disney, Chevron, DoorDash, Ulta and more",
     "dead": false
   },
@@ -2931,7 +2908,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update 12/16/26: X Money has added a $4,000 monthly spending cap for earning cashback at grocery stores and drugstores (combined). Most other purchases remain uncapped at 3%, though there are exclusio",
     "dead": false
   },
@@ -2954,7 +2931,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Airlines has announced some changes for AAdvantage® in 2027. Starting May 4, 2027 there will be a new status tier called &#8216;Silverbird&#8217;. This will provide the following: Earning 6 m",
     "dead": false
   },
@@ -2976,7 +2953,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Hilton Honors has several promotions available right now. Luckily, they&#8217;re easy to understand. The newest promotion kicks off in 2027, providing 1,000 bonus points on every stay, plus a bonus af",
     "dead": false
   },
@@ -2999,7 +2976,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €89 · Airline: AL · Depart: 2026-12-31 · Return: 2027-01-08",
     "dead": false
   },
@@ -3022,7 +2999,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: W4 · Depart: 2026-12-22 · Return: 2026-12-24",
     "dead": false
   },
@@ -3045,7 +3022,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €95 · Airline: FR · Depart: 2026-12-31 · Return: 2027-01-03",
     "dead": false
   },
@@ -3068,7 +3045,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €101 · Airline: FR · Depart: 2026-12-28 · Return: 2027-01-03",
     "dead": false
   },
@@ -3091,7 +3068,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: FR · Depart: 2027-01-10 · Return: 2027-01-30",
     "dead": false
   },
@@ -3114,7 +3091,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W4 · Depart: 2027-01-22 · Return: 2027-01-26",
     "dead": false
   },
@@ -3137,7 +3114,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €56 · Airline: FR · Depart: 2027-02-21 · Return: 2027-02-24",
     "dead": false
   },
@@ -3159,7 +3136,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €82 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-23",
     "dead": false
   },
@@ -3181,7 +3158,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €98 · Airline: EN · Depart: 2026-12-31 · Return: 2027-01-06",
     "dead": false
   },
@@ -3203,7 +3180,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €101 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-24",
     "dead": false
   },
@@ -3225,7 +3202,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €108 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-27",
     "dead": false
   },
@@ -3247,7 +3224,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €109 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-22",
     "dead": false
   },
@@ -3269,7 +3246,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-22",
     "dead": false
   },
@@ -3291,7 +3268,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €62 · Airline: FR · Depart: 2027-01-18 · Return: 2027-01-29",
     "dead": false
   },
@@ -3313,7 +3290,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €66 · Airline: FR · Depart: 2027-01-10 · Return: 2027-01-14",
     "dead": false
   },
@@ -3335,7 +3312,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €70 · Airline: FR · Depart: 2027-02-17 · Return: 2027-02-20",
     "dead": false
   },
@@ -3357,7 +3334,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €74 · Airline: FR · Depart: 2027-02-23 · Return: 2027-02-25",
     "dead": false
   },
@@ -3379,7 +3356,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €80 · Airline: FR · Depart: 2027-02-06 · Return: 2027-02-08",
     "dead": false
   },
@@ -3401,7 +3378,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €81 · Airline: FR · Depart: 2027-02-17 · Return: 2027-02-28",
     "dead": false
   },
@@ -3423,7 +3400,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: W4 · Depart: 2027-01-16 · Return: 2027-01-26",
     "dead": false
   },
@@ -3445,7 +3422,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €31 · Airline: W6 · Depart: 2027-01-22 · Return: 2027-01-24",
     "dead": false
   },
@@ -3467,7 +3444,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: W4 · Depart: 2027-01-22 · Return: 2027-01-26",
     "dead": false
   },
@@ -3489,7 +3466,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-26",
     "dead": false
   },
@@ -3511,7 +3488,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: FR · Depart: 2027-01-28 · Return: 2027-02-01",
     "dead": false
   },
@@ -3533,7 +3510,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-27",
     "dead": false
   },
@@ -3555,7 +3532,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-17",
     "dead": false
   },
@@ -3577,7 +3554,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: W6 · Depart: 2027-01-17 · Return: 2027-01-18",
     "dead": false
   },
@@ -3599,7 +3576,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T00:08:03.456465",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €44 · Airline: FR · Depart: 2027-02-05 · Return: 2027-02-07",
     "dead": false
   },
@@ -3619,28 +3596,8 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "US Mobile is offering a sale",
-    "dead": false
-  },
-  {
-    "id": "rss_did-i-inadvertently-wish-hyatt-towards-mediocrity",
-    "route": "Did I inadvertently wish Hyatt towards mediocrity?",
-    "type": "flight",
-    "url": "https://frequentmiler.com/did-i-inadvertently-wish-hyatt-towards-mediocrity/",
-    "source": "FrequentMiler",
-    "score": 1,
-    "tags": [],
-    "price": 0,
-    "currency": "",
-    "savings": 0,
-    "airline": "",
-    "dates": "",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "A couple of years ago, I wrote &#8220;My World of Hyatt wishlist. Make a good thing even better.&#8221; In that post, I made four wishes. Now, it appears that Hyatt has granted all four wishes, at lea",
     "dead": false
   },
   {
@@ -3662,7 +3619,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €38 · Airline: FR · Depart: 2026-12-31 · Return: 2027-01-06",
     "dead": false
   },
@@ -3685,7 +3642,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €104 · Airline: W4 · Depart: 2026-12-29 · Return: 2027-01-05",
     "dead": false
   },
@@ -3708,7 +3665,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: MW · Depart: 2027-01-29 · Return: 2027-02-01",
     "dead": false
   },
@@ -3731,7 +3688,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W9 · Depart: 2027-01-14 · Return: 2027-01-17",
     "dead": false
   },
@@ -3753,7 +3710,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: FR · Depart: 2027-01-22 · Return: 2027-01-25",
     "dead": false
   },
@@ -3775,7 +3732,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: W6 · Depart: 2027-02-21 · Return: 2027-02-24",
     "dead": false
   },
@@ -3797,7 +3754,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: W6 · Depart: 2027-02-02 · Return: 2027-02-06",
     "dead": false
   },
@@ -3819,7 +3776,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T05:55:39.088146",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: FR · Depart: 2027-02-26 · Return: 2027-02-28",
     "dead": false
   },
@@ -3841,7 +3798,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Hotel The Mitsui Hakone, a Marriott Luxury Collection resort, has opened in Japan with 126 keys, hot springs, and serious dining. Here's what rates and points look like.",
     "dead": false
   },
@@ -3863,7 +3820,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Somali Airlines has relaunched 35 years after the civil war grounded it, flying three older planes from Mogadishu and selling a \"business basic plus\" fare.",
     "dead": false
   },
@@ -3885,7 +3842,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Miami International Airport prepared for the arrival of more than 40 aircraft carrying international delegations to this week&#8217;s G20 summit. But one world leader took a rather different approach ",
     "dead": false
   },
@@ -3908,7 +3865,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: FR · Depart: 2026-12-30 · Return: 2027-01-04",
     "dead": false
   },
@@ -3931,7 +3888,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €104 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-22",
     "dead": false
   },
@@ -3954,7 +3911,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €105 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-24",
     "dead": false
   },
@@ -3977,7 +3934,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €27 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-23",
     "dead": false
   },
@@ -4000,7 +3957,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €31 · Airline: U2 · Depart: 2027-02-12 · Return: 2027-02-16",
     "dead": false
   },
@@ -4023,7 +3980,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: U2 · Depart: 2027-02-11 · Return: 2027-02-13",
     "dead": false
   },
@@ -4046,7 +4003,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: W6 · Depart: 2027-02-04 · Return: 2027-02-11",
     "dead": false
   },
@@ -4068,7 +4025,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €85 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-20",
     "dead": false
   },
@@ -4090,7 +4047,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €110 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-23",
     "dead": false
   },
@@ -4112,7 +4069,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €112 · Airline: OS · Depart: 2026-12-27 · Return: 2026-12-31",
     "dead": false
   },
@@ -4134,7 +4091,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: FR · Depart: 2027-01-29 · Return: 2027-02-01",
     "dead": false
   },
@@ -4156,7 +4113,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €40 · Airline: MW · Depart: 2027-02-01 · Return: 2027-02-04",
     "dead": false
   },
@@ -4178,7 +4135,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: MW · Depart: 2027-02-07 · Return: 2027-02-11",
     "dead": false
   },
@@ -4200,7 +4157,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: MW · Depart: 2026-12-29 · Return: 2027-01-04",
     "dead": false
   },
@@ -4222,7 +4179,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €55 · Airline: W6 · Depart: 2026-12-31 · Return: 2027-01-01",
     "dead": false
   },
@@ -4244,7 +4201,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: W6 · Depart: 2027-01-31 · Return: 2027-02-01",
     "dead": false
   },
@@ -4266,7 +4223,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €37 · Airline: W6 · Depart: 2027-01-22 · Return: 2027-01-27",
     "dead": false
   },
@@ -4288,7 +4245,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T13:09:55.146892",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €31 · Airline: FR · Depart: 2027-02-03 · Return: 2027-02-07",
     "dead": false
   },
@@ -4311,7 +4268,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Everyone with Delta SkyMiles (including yours truly) has felt it at some point: You have plenty of SkyMiles to use, but everywhere you look, Delta is asking you to flush &#8230; Continued",
     "dead": false
   },
@@ -4333,7 +4290,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Earning points as normal when you stay at a Hilton, or not earning points at all? You&#8217;re doing it wrong. Hilton almost always has an ongoing promotion to earn bonus &#8230; Continued",
     "dead": false
   },
@@ -4355,7 +4312,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "When’s the best time to book spring break flights? Or summer getaways? How about the holidays? Those are the questions the guys try to answer for travelers planning their 2027 &#8230; Continued",
     "dead": false
   },
@@ -4375,7 +4332,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Fly direct to Xi’an — home of the legendary Terracotta Army — for just £424 return! Enjoy full-service comfort as you journey to one of China’s most breathtaking historic cities.",
     "dead": false
   },
@@ -4395,7 +4352,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Discover Bucharest, Romania’s charming capital, with a budget-friendly getaway at the well-rated 4-star Villa Boutique Lafayette for just €52 per double room! Known for its elegant architecture, livel",
     "dead": false
   },
@@ -4417,7 +4374,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Explore the charm of Canada’s coolest city — stroll through vibrant neighborhoods and marvel at Niagara Falls! Book discounted flights from Austria starting at only €476 for a round trip.",
     "dead": false
   },
@@ -4437,7 +4394,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Discover the Maldives without spending a fortune! Enjoy a B&#038;B stay at a well-rated 4-star hotel on Maafushi Island from just €68 per night for two people. This beautiful tropical island offers wh",
     "dead": false
   },
@@ -4457,7 +4414,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Looking for your next adventure? Pegasus Airlines is running a limited-time sale on flights to many exciting destinations — starting at only €113 round trip! Whether you’re chasing history, beaches, f",
     "dead": false
   },
@@ -4477,7 +4434,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Get $10 gift card when you buy Starbucks, Safeway, Airbnb, etc. Limit 2/month.\nGet 10% discount on dozens of gift card brands, including Chipotle, Southwest",
     "dead": false
   },
@@ -4499,7 +4456,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "As part of its ongoing &#8220;12 days of Rovemas&#8221; promo, Rove is offering yet another monster transfer bonus: up to a 65% bonus when you transfer your Rove miles to Turkish Miles&#38;Smiles thro",
     "dead": false
   },
@@ -4521,7 +4478,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update: We&#8217;ve been informed that this 200K offer on the Chase Sapphire Reserve for Business® card will be &#8220;ending soon.&#8221; We don&#8217;t have an exact ending date yet, but it would be",
     "dead": false
   },
@@ -4541,30 +4498,8 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Costco is once again offering a $100 inKind gift card at a discount, dropping the price to $64.99 through December 25 or while supplies last. This could be a good deal if you plan to dine at an inKind",
-    "dead": false
-  },
-  {
-    "id": "rss_hilton-offering-1000-2000-bonus-points-per-stay-with-new-promo",
-    "route": "Hilton offering 1,000-2,000 bonus points per stay with new “promo”",
-    "type": "hotel",
-    "url": "https://frequentmiler.com/hilton-offering-1000-2000-bonus-points-per-stay-with-new-promo/",
-    "source": "FrequentMiler",
-    "score": 2,
-    "tags": [
-      "Award"
-    ],
-    "price": 0,
-    "currency": "",
-    "savings": 0,
-    "airline": "",
-    "dates": "",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Hilton Honors continues to be one of the most consistent hotel loyalty programs when it comes to the quality of its stay promotions. Unfortunately, they are consistently uninspiring. Hilton just annou",
     "dead": false
   },
   {
@@ -4585,7 +4520,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Earlier this year, we learned that United had ordered a set of Airbus A321neos that it intended to use exclusively for premium transcontinental routes within the U.S. These unique aircraft, which the ",
     "dead": false
   },
@@ -4607,7 +4542,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Booking a large vacation home usually means paying a big bill up front &#8212; well before the trip starts. Homes &#38; Villas by Marriott Bonvoy now offers another option for guests. As of today, Dec",
     "dead": false
   },
@@ -4630,7 +4565,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Want to try Belgium&#8217;s famous waffles, chocolate, beer, and fries? We&#8217;ve got the perfect award alert for you. We&#8217;re seeing a wide range of award availability in business class through",
     "dead": false
   },
@@ -4652,7 +4587,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The Lufthansa Group has provided a positive update on its plans to install Starlink inflight Wi-Fi service on all of its member carriers &#8212; meaning not just Lufthansa flights but also SWISS, ITA,",
     "dead": false
   },
@@ -4674,7 +4609,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Southwest Airlines has extended its flight schedule, and you can now book Southwest flights for travel through November 5, 2027. Here are the details you&#8217;ll need to book those late summer and fa",
     "dead": false
   },
@@ -4697,7 +4632,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The World of Hyatt Business Card is offering 70,000 points after $7,000 spend, up from 60,000. Here's how it compares to past bonuses, who's eligible, and whether it's worth it.",
     "dead": false
   },
@@ -4719,7 +4654,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The Sapphire Reserve for Business has a $795 fee and a welcome bonus I value at $3,400. Here's how I weigh whether it's worth applying for, and worth keeping.",
     "dead": false
   },
@@ -4739,7 +4674,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Kyoto will soon charge tourists 80% more than residents to ride city buses, but after squeezing onto a packed one myself, I doubt it will ease crowding.",
     "dead": false
   },
@@ -4762,7 +4697,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "KLM has finally opened business class sales on its Airbus A350, with the first flight on February 22 from Amsterdam to Toronto and Los Angeles following on March 30.",
     "dead": false
   },
@@ -4782,7 +4717,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Here's a first look at the NoMad Singapore, which just opened this week along Orchard Road, with chic, bohemian decor, a fabulous Cuban-inspired bar and an infinity pool.",
     "dead": false
   },
@@ -4802,7 +4737,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "United Airlines will debut its new Airbus A321 \"Coastliner\" just after the holidays on top coast-to-coast routes.",
     "dead": false
   },
@@ -4824,7 +4759,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Here's how to use every Capital One Venture Business benefit, from its $50 travel and software credits to Hertz status, and whether they cover the $95 fee.",
     "dead": false
   },
@@ -4844,7 +4779,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Here's what we know about Park Hyatt's first all-inclusive now open in Cancun, Mexico.",
     "dead": false
   },
@@ -4866,7 +4801,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Compare Capital One Venture X Business and Spark Cash Plus on annual fees, welcome bonuses, rewards and travel perks to find the right card for your business.",
     "dead": false
   },
@@ -4889,7 +4824,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Even points and miles experts make costly mistakes. TPG staffers share some of their biggest travel rewards blunders and how you can avoid them.",
     "dead": false
   },
@@ -4911,7 +4846,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The Brex corporate card offers redemption options built for your business. Here's how you can make them work for your needs.",
     "dead": false
   },
@@ -4933,7 +4868,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "A look at the current welcome offers on the Hilton Honors Amex cards, which allow new cardmembers to earn bonus points along with an array of other perks.",
     "dead": false
   },
@@ -4956,7 +4891,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "By linking an AAdvantage® account to a DoorDash account, eligible members can earn miles on their qualifying delivery orders.\nThe post DoorDash and American Airlines Launch New AAdvantage Miles Benefi",
     "dead": false
   },
@@ -4978,7 +4913,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "There are some American Airlines AAdvantage Program Changes coming in 2027, including a (completely worthless) new status tier!\nThe post American Adds Useless Status Level &#038; Makes Other Levels Ha",
     "dead": false
   },
@@ -5001,7 +4936,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Asiana ceased to be a carrier today, completing its integration with Korean Air. Below, you can read an Asiana first class review I published in 2018 from Seoul to Los Angeles onboard the Airbus A380-",
     "dead": false
   },
@@ -5021,7 +4956,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Imagine flying from New York to Los Angeles in three hours. Congress has passed bipartisan legislation that could eventually make that possible, paving the way for the end of a 53-year ban on civil su",
     "dead": false
   },
@@ -5041,7 +4976,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "United Airlines has placed Vasu Raja, the former Chief Commercial Officer of American Airlines, in charge of MileagePlus. While I understand the commercial rationale behind his appointment, I have som",
     "dead": false
   },
@@ -5063,7 +4998,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Air Canada Aeroplan has added yet another airline partner, this time RwandAir. A look at the RwandAir route map has me thinking about a trip to a country I&#8217;ve long wanted to visit. Air Canada Ae",
     "dead": false
   },
@@ -5086,7 +5021,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €56 · Airline: W4 · Depart: 2027-01-12 · Return: 2027-01-14",
     "dead": false
   },
@@ -5109,7 +5044,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: W9 · Depart: 2027-01-14 · Return: 2027-01-15",
     "dead": false
   },
@@ -5132,7 +5067,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: U2 · Depart: 2027-02-19 · Return: 2027-02-21",
     "dead": false
   },
@@ -5155,7 +5090,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: FR · Depart: 2027-02-27 · Return: 2027-03-02",
     "dead": false
   },
@@ -5177,7 +5112,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €55 · Airline: FR · Depart: 2026-12-29 · Return: 2027-01-01",
     "dead": false
   },
@@ -5199,7 +5134,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: FR · Depart: 2026-12-29 · Return: 2026-12-31",
     "dead": false
   },
@@ -5221,7 +5156,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €106 · Airline: VF · Depart: 2026-12-31 · Return: 2027-01-31",
     "dead": false
   },
@@ -5243,7 +5178,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €107 · Airline: FR · Depart: 2026-12-27 · Return: 2026-12-30",
     "dead": false
   },
@@ -5265,7 +5200,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €112 · Airline: OS · Depart: 2026-12-28 · Return: 2026-12-31",
     "dead": false
   },
@@ -5287,7 +5222,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €65 · Airline: FR · Depart: 2027-02-06 · Return: 2027-02-11",
     "dead": false
   },
@@ -5309,7 +5244,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €82 · Airline: FR · Depart: 2027-02-07 · Return: 2027-02-10",
     "dead": false
   },
@@ -5331,7 +5266,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €40 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-22",
     "dead": false
   },
@@ -5353,7 +5288,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: W6 · Depart: 2026-12-20 · Return: 2026-12-22",
     "dead": false
   },
@@ -5375,7 +5310,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: FR · Depart: 2027-01-23 · Return: 2027-02-01",
     "dead": false
   },
@@ -5397,7 +5332,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-17",
     "dead": false
   },
@@ -5419,7 +5354,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-18",
     "dead": false
   },
@@ -5441,7 +5376,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €33 · Airline: FR · Depart: 2027-01-11 · Return: 2027-01-14",
     "dead": false
   },
@@ -5463,7 +5398,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: W6 · Depart: 2027-02-01 · Return: 2027-02-15",
     "dead": false
   },
@@ -5485,7 +5420,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €37 · Airline: FR · Depart: 2027-02-05 · Return: 2027-02-14",
     "dead": false
   },
@@ -5507,7 +5442,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €39 · Airline: FR · Depart: 2027-02-11 · Return: 2027-02-16",
     "dead": false
   },
@@ -5529,7 +5464,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2027-02-02 · Return: 2027-02-07",
     "dead": false
   },
@@ -5551,7 +5486,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: W6 · Depart: 2027-02-22 · Return: 2027-02-27",
     "dead": false
   },
@@ -5573,7 +5508,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: FR · Depart: 2027-02-15 · Return: 2027-02-23",
     "dead": false
   },
@@ -5595,7 +5530,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T19:02:34.486347",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €48 · Airline: FR · Depart: 2027-02-26 · Return: 2027-03-01",
     "dead": false
   },
@@ -5617,7 +5552,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to/from Honolulu Matrix Airfare Search by ITA Software will price this at $284 (Basic Economy). Use those dates on Read More",
     "dead": false
   },
@@ -5637,7 +5572,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "With two weeks left in 2026, Kyle tallied up $1,063 in card credits he&#8217;s using before the ball drops &#8230; and he found a few he&#8217;d completely forgotten about. Plus, &#8230; Continued",
     "dead": false
   },
@@ -5657,7 +5592,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Corsair is offering direct flights to Saint-Denis from just €499 return — a very attractive fare for one of the most dramatic islands in the Indian Ocean!",
     "dead": false
   },
@@ -5679,7 +5614,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Ready for your next adventure? Discover the vibrant culture, delicious cuisine, and stunning landscapes of South Korea with this excellent Air China!",
     "dead": false
   },
@@ -5699,7 +5634,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "TradeUp brokerage is offering new and existing customers a $150-$8,000 bonus for cash deposits or equity transfers of $10,000-$1 million. Bonuses are paid quarterly in trading vouchers ",
     "dead": false
   },
@@ -5719,7 +5654,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "List of all the best checking, savings and bank account bonuses for December, 2026. $3,500+ in nationwide bonuses. $10,000+ in state bonuses. ",
     "dead": false
   },
@@ -5739,7 +5674,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Yesterday, American AAdvantage announced multiple changes to its loyalty program starting in 2027. The most significant are the creation of the new (and quite mediocre) &#8220;Silverbird&#8221; status",
     "dead": false
   },
@@ -5762,7 +5697,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Singapore Airlines KrisFlyer has released its latest list of &#8220;Spontaneous Escapes,&#8221; discounted award redemptions valid only for travel in the following calendar month. This month, six rout",
     "dead": false
   },
@@ -5787,7 +5722,7 @@
     "grey_zone": true,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "PayRewards is a service, like Melio, that lets you pay business expenses by credit card for a 2.9% fee. Although both services let you earn credit card rewards on your spend, PayRewards goes a step fu",
     "dead": false
   },
@@ -5809,7 +5744,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "After offering 4 free-night awards for a couple of months, the Chase World of Hyatt card is back to its normal welcome offer of Hyatt points. This new offer gets you 30,000 World of Hyatt points after",
     "dead": false
   },
@@ -5832,7 +5767,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "If you&#8217;re considering adding a premium business credit card to your wallet, the Sapphire Reserve for Business℠ and Capital One Venture X Business Card are likely 2 options that you&#8217;re stro",
     "dead": false
   },
@@ -5854,7 +5789,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Qatar Airways&#8217; Privilege Club is running a limited-time promotion through which members can buy Qpoints (the currency that determines elite status within the program) at a 40% discount to requal",
     "dead": false
   },
@@ -5874,7 +5809,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Phoenix Sky Harbor International Airport has added a slew of international flights to its roster. Add another to that list. Copa Airlines, the Star Alliance member, will start nonstop flights between ",
     "dead": false
   },
@@ -5897,7 +5832,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Cheese, chocolate, and beautiful scenery &#8212; what more could you want in a destination? How about arriving there in a lie-flat business class at a great price? Our team has found plenty of availab",
     "dead": false
   },
@@ -5919,7 +5854,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The Andaz Peninsula Papagayo Resort in Costa Rica is one of Hyatt&#8217;s most popular resorts. This 1,400-acre eco-resort in Costa Rica&#8217;s Guanacaste region has everything you could want, but ca",
     "dead": false
   },
@@ -5941,7 +5876,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Right now, the Sapphire Reserve for Business℠ has a huge 200,000-point welcome bonus offer, which is the highest offer we&#8217;ve ever seen on an Ultimate Rewards-earning card. We now know this offer",
     "dead": false
   },
@@ -5961,7 +5896,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "India's Supreme Court has ordered the final Air India AI171 crash report be submitted under sealed cover, and it might never be made public. Here's why the optics are so bad.",
     "dead": false
   },
@@ -5983,7 +5918,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "United will launch its 161-seat Coastliner Airbus A321neos on January 7, 2027, starting with Newark to Los Angeles and San Francisco, and will add Polaris Lounge access on transcon flights.",
     "dead": false
   },
@@ -6003,7 +5938,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "WestJet will cut about 4.5% of flights between January and April 2027, saying government aid to Air Transat, Flair, and Porter creates an uneven playing field.",
     "dead": false
   },
@@ -6023,7 +5958,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Discover six of the best credit card welcome offers for December 2026, how much they're worth and why TPG experts recommend these cards.",
     "dead": false
   },
@@ -6043,7 +5978,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Bilt is changing its rewards in 2027, but existing cardholders can keep earning 4% Bilt Cash if you act by Dec. 31.",
     "dead": false
   },
@@ -6063,7 +5998,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Copa joins Japan Airlines and Lufthansa in adding Phoenix to its growing U.S. map.",
     "dead": false
   },
@@ -6085,7 +6020,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Express has announced that cardmembers can now discover and enroll in relevant Amex Offers directly in ChatGPT.\nThe post American Express Now Lets You Explore and Add Amex Offers in ChatGPT a",
     "dead": false
   },
@@ -6107,31 +6042,8 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Hilton Honors has revealed its first global promotion for 2027, called “More Stays, More Points.” Members can earn 1,000 bonus points on every stay, plus an additional 5,000 bonus points for every fiv",
-    "dead": false
-  },
-  {
-    "id": "tp_PRG_GDN_2026-12-30_2027-01-11_46",
-    "route": "PRG → GDN — €46 RT (FR, 2026-12-30 to 2027-01-11)",
-    "type": "flight",
-    "url": "https://www.aviasales.com/search/PRG3012GDN11011?t=FR17986170001798621800000080PRGGDN17997066001799711400000080GDNPRG_586690c58dc79772f83da0223e55565e_4110&search_date=17122026&expected_price_uuid=01a285a1-01ad-8030-e9be-da6613fc45f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6PHZfXpZyLsHeTlo9UqjyA&expected_price_source=share&expected_price_currency=eur&expected_price=46",
-    "source": "Travelpayouts",
-    "score": 5,
-    "tags": [
-      "PRG/VIE/BUD",
-      "PRG_ANY"
-    ],
-    "price": 46,
-    "currency": "€",
-    "savings": 0,
-    "airline": "FR",
-    "dates": "2026-12-30 → 2027-01-11",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Price: €46 · Airline: FR · Depart: 2026-12-30 · Return: 2027-01-11",
     "dead": false
   },
   {
@@ -6153,7 +6065,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €98 · Airline: W4 · Depart: 2026-12-24 · Return: 2026-12-31",
     "dead": false
   },
@@ -6176,7 +6088,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €47 · Airline: FR · Depart: 2027-01-20 · Return: 2027-01-26",
     "dead": false
   },
@@ -6199,7 +6111,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: MW · Depart: 2027-01-22 · Return: 2027-01-25",
     "dead": false
   },
@@ -6222,7 +6134,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €54 · Airline: FR · Depart: 2027-01-28 · Return: 2027-01-31",
     "dead": false
   },
@@ -6245,7 +6157,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €50 · Airline: FR · Depart: 2027-02-01 · Return: 2027-02-05",
     "dead": false
   },
@@ -6268,7 +6180,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €61 · Airline: FR · Depart: 2027-02-01 · Return: 2027-02-04",
     "dead": false
   },
@@ -6291,7 +6203,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €69 · Airline: W4 · Depart: 2027-02-01 · Return: 2027-02-07",
     "dead": false
   },
@@ -6314,7 +6226,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €69 · Airline: W4 · Depart: 2027-02-05 · Return: 2027-02-10",
     "dead": false
   },
@@ -6337,7 +6249,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €71 · Airline: W6 · Depart: 2027-02-11 · Return: 2027-02-16",
     "dead": false
   },
@@ -6360,7 +6272,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €71 · Airline: W6 · Depart: 2027-02-20 · Return: 2027-02-24",
     "dead": false
   },
@@ -6383,7 +6295,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €73 · Airline: W6 · Depart: 2027-02-22 · Return: 2027-03-01",
     "dead": false
   },
@@ -6405,7 +6317,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-28",
     "dead": false
   },
@@ -6427,7 +6339,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: FR · Depart: 2026-12-23 · Return: 2027-01-03",
     "dead": false
   },
@@ -6449,7 +6361,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €28 · Airline: FR · Depart: 2027-01-15 · Return: 2027-01-17",
     "dead": false
   },
@@ -6471,7 +6383,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-17T23:39:55.681282",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: FR · Depart: 2027-02-13 · Return: 2027-02-15",
     "dead": false
   },
@@ -6495,7 +6407,7 @@
     "grey_zone": true,
     "approved": false,
     "created_at": "2026-12-18T05:26:52.688515",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Check your email: Delta SkyMiles Shopping is offering 500 bonus Delta miles when you shop $50 or more through their shopping portal. Valid 12/17-12/23",
     "dead": false
   },
@@ -6517,7 +6429,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T05:26:52.688515",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Delta is back with a new gift card deal, this time offering up to $100 in Amazon gift cards when you purchase Delta gift cards. Of course, you have to plunk down a cool $1200 to get all $100. The deal",
     "dead": false
   },
@@ -6539,7 +6451,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T05:26:52.688515",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The World of Hyatt Credit Card is advertising up to 60,000 points, but the real incremental bonus is 45,000. Here's the offer, eligibility rules, and long-term value.",
     "dead": false
   },
@@ -6561,7 +6473,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T05:26:52.688515",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "From celebrity chef dinners to private performances, see how the Capital One Venture X and Citi Strata Elite offer value beyond points and miles.",
     "dead": false
   },
@@ -6581,7 +6493,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "If you’re tired of beige rooms and safe, minimalist hotels, this one goes completely in the opposite direction. Think deep reds, velvet textures, dramatic curtains, neon details and theatrical styling",
     "dead": false
   },
@@ -6604,7 +6516,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Plan a winter escape to sunny Red Sea coasts! Book Pegasus or direct Smartwings flights and a stay at the 4* resort with all meals and drinks included from only €381 per person (based on 2 people shar",
     "dead": false
   },
@@ -6624,7 +6536,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Sun, sea, and adventure await — don’t miss this excellent deal! TUI is offering discounted flights to Cape Verde starting at only €283 for a round trip.",
     "dead": false
   },
@@ -6644,8 +6556,9 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Whether you're after relaxing days by the Indian Ocean or unforgettable adventures inland, Sri Lanka promises an incredible holiday experience. Air Arabia is offering affordable flights to Colombo for"
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Whether you're after relaxing days by the Indian Ocean or unforgettable adventures inland, Sri Lanka promises an incredible holiday experience. Air Arabia is offering affordable flights to Colombo for",
+    "dead": false
   },
   {
     "id": "rss_flights-from-paris-to-bali-e576",
@@ -6665,8 +6578,9 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Dreaming of the ultimate tropical getaway? China Southern Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €576  - a superb value for travel to Indonesia’s"
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Dreaming of the ultimate tropical getaway? China Southern Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €576  - a superb value for travel to Indonesia’s",
+    "dead": false
   },
   {
     "id": "rss_jetblue-offers-a-holiday-gift-do-i-go-for-mosaic-3",
@@ -6686,8 +6600,9 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "I recently wrote about using the December Rent Day promotion (long since expired) to go for JetBlue Mosaic 3 status. I started the ball rolling on that, but haven&#8217;t yet taken the next step. Then"
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "I recently wrote about using the December Rent Day promotion (long since expired) to go for JetBlue Mosaic 3 status. I started the ball rolling on that, but haven&#8217;t yet taken the next step. Then",
+    "dead": false
   },
   {
     "id": "rss_chase-offers",
@@ -6705,8 +6620,9 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Chase Offers lets cardmembers earn statement credits at select retailers. Here's how to find and register for offers, plus tips for getting the most value from the program."
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Chase Offers lets cardmembers earn statement credits at select retailers. Here's how to find and register for offers, plus tips for getting the most value from the program.",
+    "dead": false
   },
   {
     "id": "rss_rove-turkish-japan-airlines-transfer-bonuses",
@@ -6726,7 +6642,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Rove members can get 50% to 65% transfer bonuses to Turkish Miles&Smiles and Japan Airlines Mileage Bank through Dec. 24, plus limited-time shopping and gift card boosts."
   },
   {
@@ -6745,7 +6661,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Turkish Airlines has opened a new lounge at Hong Kong International Airport (HKG), giving Star Alliance passengers another lounge option at an airport with some of the finest lounges in the word. Turk"
   },
   {
@@ -6767,7 +6683,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €80 · Airline: FR · Depart: 2026-12-19 · Return: 2027-01-03"
   },
   {
@@ -6789,7 +6705,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €105 · Airline: VF · Depart: 2026-12-31 · Return: 2027-01-12"
   },
   {
@@ -6811,7 +6727,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €106 · Airline: QS · Depart: 2026-12-29 · Return: 2027-01-09"
   },
   {
@@ -6833,7 +6749,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €106 · Airline: FR · Depart: 2026-12-23 · Return: 2027-01-29"
   },
   {
@@ -6855,7 +6771,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €42 · Airline: U2 · Depart: 2027-01-22 · Return: 2027-01-24"
   },
   {
@@ -6877,7 +6793,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: W4 · Depart: 2027-01-15 · Return: 2027-01-15"
   },
   {
@@ -6899,7 +6815,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: FR · Depart: 2027-01-09 · Return: 2027-01-11"
   },
   {
@@ -6921,7 +6837,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €43 · Airline: U2 · Depart: 2027-02-12 · Return: 2027-02-14"
   },
   {
@@ -6943,7 +6859,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €49 · Airline: FR · Depart: 2027-02-27 · Return: 2027-03-06"
   },
   {
@@ -6965,7 +6881,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €54 · Airline: FR · Depart: 2027-02-02 · Return: 2027-02-04"
   },
   {
@@ -6987,7 +6903,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: U2 · Depart: 2027-02-12 · Return: 2027-02-17"
   },
   {
@@ -7009,7 +6925,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €62 · Airline: FR · Depart: 2027-02-06 · Return: 2027-02-07"
   },
   {
@@ -7031,7 +6947,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €72 · Airline: W4 · Depart: 2027-02-23 · Return: 2027-02-27"
   },
   {
@@ -7053,7 +6969,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €74 · Airline: W4 · Depart: 2027-02-01 · Return: 2027-02-02"
   },
   {
@@ -7074,7 +6990,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €113 · Airline: EN · Depart: 2026-12-25 · Return: 2026-12-29"
   },
   {
@@ -7095,7 +7011,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €29 · Airline: FR · Depart: 2027-02-05 · Return: 2027-02-13"
   },
   {
@@ -7116,7 +7032,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: MW · Depart: 2027-02-26 · Return: 2027-02-27"
   },
   {
@@ -7137,7 +7053,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: FR · Depart: 2027-02-05 · Return: 2027-02-08"
   },
   {
@@ -7158,7 +7074,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €64 · Airline: FR · Depart: 2027-02-21 · Return: 2027-02-26"
   },
   {
@@ -7179,7 +7095,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €86 · Airline: FR · Depart: 2027-02-19 · Return: 2027-02-25"
   },
   {
@@ -7200,7 +7116,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €87 · Airline: FR · Depart: 2027-02-09 · Return: 2027-02-10"
   },
   {
@@ -7221,14 +7137,14 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: FR · Depart: 2026-12-22 · Return: 2026-12-29"
   },
   {
     "id": "tp_BUD_LON_2026-12-19_2026-12-28_55",
     "route": "BUD → LON — €55 RT (FR, 2026-12-19 to 2026-12-28)",
     "type": "flight",
-    "url": "https://www.aviasales.com/search/BUD1912LON28121?t=FR17976594001797665100000155BUDSTN17984415001798453200000135SENBUD_3513dcca7e0981acf2d5ba0a0d1f9113_4920&search_date=18122026&expected_price_uuid=01a28676-9401-8030-236b-d38976376bfd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=51dQXSEliLkciiS2cNQ-yQ&expected_price_source=share&expected_price_currency=eur&expected_price=55",
+    "url": "https://www.aviasales.com/search/BUD1912LON28121?t=FR17976888001797694500000155BUDSTN17984415001798453200000135SENBUD_24b5abd3a87973c12ada6154d2acfed7_4920&search_date=18122026&expected_price_uuid=01a28676-9401-8030-236b-d38976376bfd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=COJG0_BLVSljIHGFWRKMtA&expected_price_source=share&expected_price_currency=eur&expected_price=55",
     "source": "Travelpayouts",
     "score": 5,
     "tags": [
@@ -7242,7 +7158,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €55 · Airline: FR · Depart: 2026-12-19 · Return: 2026-12-28"
   },
   {
@@ -7263,7 +7179,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €60 · Airline: MW · Depart: 2026-12-31 · Return: 2027-01-09"
   },
   {
@@ -7284,7 +7200,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €29 · Airline: W6 · Depart: 2027-01-28 · Return: 2027-01-29"
   },
   {
@@ -7305,7 +7221,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €29 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-25"
   },
   {
@@ -7326,7 +7242,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: W4 · Depart: 2027-01-25 · Return: 2027-01-27"
   },
   {
@@ -7347,7 +7263,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €32 · Airline: W6 · Depart: 2027-01-22 · Return: 2027-01-25"
   },
   {
@@ -7368,7 +7284,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €36 · Airline: W6 · Depart: 2027-01-07 · Return: 2027-01-11"
   },
   {
@@ -7389,7 +7305,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €41 · Airline: W6 · Depart: 2027-02-02 · Return: 2027-02-10"
   },
   {
@@ -7410,7 +7326,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €41 · Airline: W6 · Depart: 2027-02-07 · Return: 2027-02-10"
   },
   {
@@ -7431,7 +7347,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: W6 · Depart: 2027-02-01 · Return: 2027-02-10"
   },
   {
@@ -7452,7 +7368,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T12:49:44.368898",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €46 · Airline: FR · Depart: 2027-02-15 · Return: 2027-02-24"
   },
   {
@@ -7473,7 +7389,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale for nonstop service to St. Thomas. The $381 fare is the regular fare which allows for normal size carry-on Read More"
   },
   {
@@ -7494,7 +7410,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Hanoi Matrix Airfare Search by ITA Software will price this at $661. Use those dates on Singapore Air Read More"
   },
   {
@@ -7515,7 +7431,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Dubai Sample Travel Date: February 3rd &#8211; 10th, 2027 This is just ONE SAMPLE travel date, for more Read More"
   },
   {
@@ -7536,7 +7452,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Denmark Matrix Airfare Search by ITA Software will price this at $463 (Basic Economy). Use those dates on  Read More"
   },
   {
@@ -7558,7 +7474,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Singapore Matrix Airfare Search by ITA Software will price this at $800. Use those dates on Expedia should Read More"
   },
   {
@@ -7580,7 +7496,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Bali Matrix Airfare Search by ITA Software will price this at $979. Use those dates on Expedia should Read More"
   },
   {
@@ -7601,7 +7517,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Bergen Matrix Airfare Search by ITA Software will price this at $531 (Basic Economy). Use those dates on  Read More"
   },
   {
@@ -7622,7 +7538,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Manila. United&#8217;s $1,169 fare is a regular economy fare with TWO checked bags , normal size carry-on and Read More"
   },
   {
@@ -7643,7 +7559,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale for nonstop service to Seoul United&#8217;s $1,023 fare is a regular economy fare with TWO checked bags , normal Read More"
   },
   {
@@ -7664,7 +7580,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Helsinki. Matrix Airfare Search by ITA Software will price this at $408 (Basic Economy). Use those dates on  Read More"
   },
   {
@@ -7685,7 +7601,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Helsinki. Matrix Airfare Search by ITA Software will price this at $406 (Basic Economy). Use those dates on  Read More"
   },
   {
@@ -7706,7 +7622,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Happy Friday! Still scrambling for a gift for the traveler in your life? Today&#8217;s roundup has last-minute presents and stocking stuffers that can still arrive before Dec. 24, from a &#8230; Conti"
   },
   {
@@ -7725,7 +7641,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Yes, they really came up that fast: The holidays are pretty much here. And whether you&#8217;re procrastinating on buying gifts for the traveler in your life or just need something &#8230; Continued"
   },
   {
@@ -7744,7 +7660,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "If Namibia has been sitting somewhere near the top of your travel wishlist, this is a very good excuse to finally make it happen. Lufthansa Group flights from Stockholm and Oslo to Windhoek start from"
   },
   {
@@ -7763,7 +7679,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "This is one of those itineraries where the journey itself is part of the attraction. You start on Egypt’s Red Sea coast, spend two days making the legendary passage through the Suez Canal, get an unus"
   },
   {
@@ -7785,7 +7701,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Travellers from Central Europe now have more options for a winter getaway on the Persian Gulf coast. Kuwaiti low-cost carrier Jazeera Airways has launched its first-ever winter flights from Kraków and"
   },
   {
@@ -7806,7 +7722,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "This is a very interesting Business Class fare to East Africa: Paris → Kigali → Zanzibar and back for €1649 return, with Business Class on every sector. The best part is the long-haul flight. The Pari"
   },
   {
@@ -7828,7 +7744,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Get advantage of these discounted open-jaw flights to Bangkok with Saudia from just €385! The cheapest return flights are to Frankfurt, Geneva, and Munich."
   },
   {
@@ -7847,7 +7763,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "If you want Mexico without the typical all-inclusive Caribbean vibe, Baja California feels like another world. Condor is offering return flights from several European cities from just €462, making it "
   },
   {
@@ -7868,7 +7784,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Capital One Shopping and Capital One Offers are featuring up to 30% or 25X miles back for GetYourGuide purchases today. This is Capital One Shopping&#8217;s &#8220;Offer of the Day,&#8221; so you won&"
   },
   {
@@ -7889,7 +7805,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "World of Hyatt is running targeted promotions to earn bonus points on stays. Details vary from person to person, but the offers we&#8217;ve seen so far are 10K bonus points after five or ten stays, or"
   },
   {
@@ -7908,7 +7824,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update 12/18/26: The bonus for referring friends has been increased to $50 through 1/24/27. Note that the friend still receives $25 off their first dine; the increased bonus applies only to the person"
   },
   {
@@ -7929,7 +7845,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Wells Fargo is a relatively new player in the transferable points space. The bank first added travel partners when it launched the Autograph Journey card. Although the list was fairly modest at first,"
   },
   {
@@ -7950,7 +7866,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "As part of its ongoing &#8220;12 days of Rovemas&#8221; event, Rove is offering another sizeable transfer bonus, this time to Japan Airlines Mileage Bank. Through December 24th, 2026, most members wil"
   },
   {
@@ -7971,7 +7887,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Mileage Earnings and a new Elite Tier Earlier this year, United lowered the miles they award to non-cardholders. Previously, airlines incentivized being a co-brand cardholder by dangling perks like fr"
   },
   {
@@ -7992,7 +7908,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Please note: This is a sponsored post. NIIMBOT D110 Mini Label Maker Machine With Bluetooth Thermal Printer For $7.19 From Amazon Use code (Exp. 12/31): F2ETZO3P New Upgrade: NIIMBOT D110 Upgraded Ver"
   },
   {
@@ -8011,7 +7927,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "10 Pack Of Dr Pepper Mini Cans 7.5oz. For $4.46 From Amazon This was selling for $4.97 yesterday and is now the lowest price ever from Amazon. Item Package Length: 11.0cm Item Package Width: 11.5cm It"
   },
   {
@@ -8030,7 +7946,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Samsung 27″ Odyssey G3 IPS FHD 200Hz Gaming Monitor For $129.99 Shipped From Amazon This was selling for $189.99 and is now the lowest price ever from Amazon. Samsung’s 27&#8243; Odyssey G3 (G30H), th"
   },
   {
@@ -8049,7 +7965,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update: DEAD! Don’t miss it if this becomes alive again. Sign up for deal notification alerts here!\nThe post Victorinox Swiss Army Super Tinker Pocket Tool For $24.87 Shipped From Amazon appeared firs"
   },
   {
@@ -8068,7 +7984,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "La Crosse Technology Projection Alarm Clock With Indoor Temperature For $16.93 From Amazon -Clip the $1.88 off coupon on the product page. Not seeing coupons on Amazon anymore? You may be stuck in Ama"
   },
   {
@@ -8087,7 +8003,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Save Up To 50% On CLIF Bars, Oreo, Chips Ahoy, And Ritz (OU-D) From Amazon; 12 CLIF Builders Oreo Protein Bars For $8.36-$10.03 Shipped And More! Select “Subscribe &#38; Save” and clip the 35% off cou"
   },
   {
@@ -8106,7 +8022,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Save Up To 55% On Degree, Vaseline, TRESemmé, And SheaMoisture From Amazon; 3 Pack Of Degree Men Black + White Antiperspirant Spray Just $7.01-$7.79 Shipped And More! Save 40% plus 5%-15% via Subscrib"
   },
   {
@@ -8125,7 +8041,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Shop the full kitchen sale here Storage And Organization Contigo SnapSeal 16oz. Stainless Steel Water Bottle With Leakproof Lid: $14.69 This was selling for $20.99 and is now the lowest price ever fro"
   },
   {
@@ -8144,7 +8060,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Apple iPad Pro 13″ M4 1TB Wi-Fi 6E + 5G Cellular Tablet For $1,599 Shipped From Amazon This was selling for $2,199 yesterday and is now the lowest price ever from Amazon. WHY IPAD PRO; iPad Pro is the"
   },
   {
@@ -8163,7 +8079,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update: DEAD! Don’t miss it if this becomes alive again. Sign up for deal notification alerts here!\nThe post 12 Pack Of Cinnamon Toast Crunch Breakfast Cereal 2oz. Cups (OU-D) For $5.14-$5.42 From Ama"
   },
   {
@@ -8182,7 +8098,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Coleman Xtreme 50-Qt. Rolling Cooler With Wheels For $38.99 Shipped From Amazon This was selling for $64.99 yesterday and is now the lowest price in the past four years from Amazon. KEEPS ICE UP TO 5 "
   },
   {
@@ -8201,7 +8117,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Colgate Cavity Protection Fluoride Toothpaste 1oz. Tube For $0.90 From Amazon This will be cheaper per ounce if you purchase a 6 pack of 6oz tubes and even cheaper if you purchase a quantity of 4 six "
   },
   {
@@ -8220,7 +8136,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "40 Snack Bags Of Ruffles Original Potato Chips For $6.66-$7.45 From Amazon This was selling for $19.98 yesterday and is now the lowest price ever without a coupon from Amazon. -OU-Parve.  The package "
   },
   {
@@ -8239,7 +8155,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Apple AirPods Max 2 Wireless Over-Ear Headphones For Just $399 Shipped From Amazon! Available in: Starlight, Midnight, Blue, Purple, or Orange. This was selling for $449 and is now the lowest price ev"
   },
   {
@@ -8260,7 +8176,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "JetBlue is making it easier for travelers to visit its new BlueHouse airport lounges. Starting today, December 18, 2026, travelers can purchase single-visit JetBlue BlueHouse passes online rather than"
   },
   {
@@ -8282,7 +8198,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Airlines AAdvantage members now have another way to redeem their miles. It&#8217;s now possible to spend AA miles on flights operated by Porter, a quickly growing Canadian airline whose bigge"
   },
   {
@@ -8301,7 +8217,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Italy&#8217;s flag carrier ITA Airways, a member of Lufthansa Group and a partner of United Airlines Mileage Plus, may start flying to the U.S. again from Milan years after abandoning long-haul flight"
   },
   {
@@ -8320,7 +8236,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Capital One Shopping has a deal of the day each day, and some are better than others. This is a good one. You can earn 25% back as rewards on GetYourGuide bookings, letting you book airport transfers,"
   },
   {
@@ -8339,7 +8255,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The author was a guest of Palazzo Caracciolo Naples, Tapestry Collection by Hilton. All opinions are the author’s own, and Palazzo Caracciolo Naples, Tapestry Collection by Hilton, had no input in any"
   },
   {
@@ -8363,7 +8279,7 @@
     "grey_zone": true,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Business owners looking to earn some extra points on their business expenses have another reason to look at PayRewards. The bill payment system that lets businesses pay everyday bills and earn valuabl"
   },
   {
@@ -8384,7 +8300,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "I have more than 20 credit cards, but I don&#8217;t use them all equally. Some offer travel perks, others offer hotel free night certificates, and others I keep around because they have a low or no an"
   },
   {
@@ -8405,7 +8321,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Copa Airlines will launch four weekly flights between Phoenix and Panama City on May 12, 2027, giving Phoenix its first nonstop to Panama and Copa its 18th US gateway."
   },
   {
@@ -8427,7 +8343,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American and Porter's partnership now includes mileage redemptions, as AAdvantage members can book Porter flights with miles. Here's how it works and what pricing looks like."
   },
   {
@@ -8448,7 +8364,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Aircalin has taken delivery of its first Airbus A350-900, and revealed a cabin with 32 business class suites. I still can't fully make sense of the order."
   },
   {
@@ -8469,7 +8385,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Alaska Atmos Rewards has blocked all American award space in some markets, including Miami and Dallas to New York, while British Airways Club still sees the seats."
   },
   {
@@ -8490,7 +8406,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Reuters reported that KLM was phasing out Flying Blue over emissions, then pulled the story within hours. The press release was fake, and I suspect climate activists were behind it."
   },
   {
@@ -8509,7 +8425,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "ITA Airways CEO Joerg Eberhart wants to test long haul flights from Milan Malpensa. With Lufthansa Group behind it and Emirates circling, it may work better than Alitalia's attempt."
   },
   {
@@ -8528,7 +8444,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Qantas is making Sydney to Bengaluru seasonal, so it will operate no flights between Australia and India from March 27 to October 31, 2027, leaving Air India alone."
   },
   {
@@ -8549,7 +8465,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "See the latest credit card transfer bonuses, including up to 65% to Turkish Airlines and Japan Airlines, up to 55% to Copa Airlines and 40% to Virgin Atlantic."
   },
   {
@@ -8568,7 +8484,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The American Express Gold has a lot of perks, but is it worth the annual fee? Here's what you need to know to decide."
   },
   {
@@ -8587,7 +8503,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Here is everything you need to know about the Hilton Honors Surpass Amex card, who should apply and if it's worth it for Hilton Honors loyalists and guests."
   },
   {
@@ -8608,7 +8524,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Jon Schweppe's approach to protecting poor people from credit card interest could leave them paying thirteen times as much to borrow money."
   },
   {
@@ -8629,7 +8545,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "This card has never had insane bonuses.  It's a keeper, and a tool for earning status.  I have the card and the category 1-4 free night after each cardmember anniversary more than covers the $95 annua"
   },
   {
@@ -8650,7 +8566,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American, Delta and United have added a grand total of two traditional airport clubs in 15 years. Meanwhile, credit card companies have built 32 lounges — and every single one is at an airport where t"
   },
   {
@@ -8673,7 +8589,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "United already lets some credit card customers book business class awards once reserved for its top frequent flyers. American’s new Silverbird status will be available even with a no annual fee card y"
   },
   {
@@ -8695,7 +8611,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Airlines has added Porter Airlines as an AAdvantage redemption partner. Prices are variable, and you’ll find that premium economy can be even cheaper than coach. While Alaska Airlines often h"
   },
   {
@@ -8716,7 +8632,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Uber is reportedly in talks with several credit card issuers to launch a new co-branded credit card that would offer elevated rewards for Uber One members.\nThe post Uber Is Looking to Launch a Credit "
   },
   {
@@ -8738,7 +8654,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "There is a Oneworld Lounge Access With American Airlines change that could affect some oneworld members in a major way.\nThe post American Airlines&#8217; Lounge Access Change Cuts Some Oneworld Member"
   },
   {
@@ -8759,7 +8675,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "In our Around the Web series we take a look at interesting articles that cover miles, points, travel and personal finance.\nThe post Cruise For Life Dream Becomes A Nightmare, How inKind Became $1.5 Tr"
   },
   {
@@ -8780,7 +8696,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Amazon is bringing back Fuel Up Fridays for Prime members, doubling its regular fuel savings at participating gas stations.\nThe post Amazon Prime Members Save 20¢ Per Gallon Every Friday appeared firs"
   },
   {
@@ -8802,7 +8718,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "United Airlines has expanded the ability for Polaris business class passengers to decline meals before their flights to Europe. While I applaud the effort to reduce food waste, think carefully before "
   },
   {
@@ -8823,7 +8739,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Airlines is making substantial changes to its AAdvantage loyalty program in 2027, including higher elite status qualification requirements, a new entry-level status tier, and a whopping 40% r"
   },
   {
@@ -8844,7 +8760,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "A Delta Air Lines flight bound for South Korea diverted to Alaska after a passenger locked himself in a lavatory with his wife, resulting in an overnight delay and an unexpected visit to Anchorage for"
   },
   {
@@ -8863,7 +8779,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Armenian Prime Minister Nikol Pashinyan traveled to Miami this week for the G20 summit, but along the way he seemed to take on a second job as a travel blogger. I&#8217;ve thoroughly enjoyed his rathe"
   },
   {
@@ -8886,7 +8802,7 @@
     "grey_zone": true,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Did you know that you can fly in lie flat business class ( or better premium economy, economy ) seats when flying domestically in the US? These planes are often on the transcontinental ( LA/SFO to New"
   },
   {
@@ -8907,7 +8823,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "In 2024, I locked in  IHG One Rewards Diamond status simply by purchasing points for $640. In 2025, I did the same deal is back, but it was $800. Ultimately, I decided to go for it again this year mai"
   },
   {
@@ -8926,7 +8842,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Rumor: Chase may launch a mid-tier Chase Sapphire Vista card with a reported $395 annual fee and about $920 in credits. Here's what's been reported, and my take."
   },
   {
@@ -8948,7 +8864,7 @@
     "grey_zone": true,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "As of December 10, 2026, World of Hyatt and Etihad Guest members can link accounts to earn on each other's flights and stays, and Etihad miles now convert to Hyatt points at 2.5:1. Here's what's worth"
   },
   {
@@ -8969,7 +8885,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "American Express launched an Amex Offers plugin in ChatGPT on December 11, 2026. Here's what it does, who can use it, how to connect it, and the privacy questions still open."
   },
   {
@@ -8988,7 +8904,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Check out the latest quarterly Chase Freedom bonus categories"
   },
   {
@@ -9011,7 +8927,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "We give you the good good on Flying Blue Promo rewards"
   },
   {
@@ -9033,7 +8949,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Don't forget today is double points day with Bilt Rewards Mastercard"
   },
   {
@@ -9056,7 +8972,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Finding award space can be SOOOOO time consuming and while search tools like PointsPath, Seats.Aero, PointsYeah, etc are amazing, you can actually leverage several of them with an API and allow an AI "
   },
   {
@@ -9075,7 +8991,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "We break down the Capital One Venture Rewards credit card and illustrate why it should be seriously considered to fill a slot in your wallet."
   },
   {
@@ -9097,7 +9013,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: QS · Depart: 2026-12-20 · Return: 2026-12-22"
   },
   {
@@ -9119,7 +9035,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €107 · Airline: W4 · Depart: 2026-12-31 · Return: 2027-01-10"
   },
   {
@@ -9141,7 +9057,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €35 · Airline: FR · Depart: 2027-01-20 · Return: 2027-01-27"
   },
   {
@@ -9163,7 +9079,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: FR · Depart: 2027-01-16 · Return: 2027-01-22"
   },
   {
@@ -9185,7 +9101,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W9 · Depart: 2027-01-14 · Return: 2027-01-21"
   },
   {
@@ -9207,7 +9123,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €57 · Airline: W4 · Depart: 2027-01-25 · Return: 2027-01-27"
   },
   {
@@ -9229,7 +9145,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €58 · Airline: W4 · Depart: 2027-01-25 · Return: 2027-01-28"
   },
   {
@@ -9251,7 +9167,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €70 · Airline: W4 · Depart: 2027-02-20 · Return: 2027-02-23"
   },
   {
@@ -9273,7 +9189,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €75 · Airline: U2 · Depart: 2027-02-18 · Return: 2027-02-28"
   },
   {
@@ -9294,7 +9210,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €68 · Airline: FR · Depart: 2026-12-26 · Return: 2027-01-04"
   },
   {
@@ -9315,7 +9231,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €69 · Airline: LO · Depart: 2026-12-21 · Return: 2027-01-25"
   },
   {
@@ -9336,7 +9252,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €86 · Airline: FR · Depart: 2026-12-20 · Return: 2026-12-28"
   },
   {
@@ -9357,7 +9273,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €92 · Airline: FR · Depart: 2026-12-26 · Return: 2026-12-27"
   },
   {
@@ -9378,7 +9294,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €116 · Airline: MW · Depart: 2026-12-22 · Return: 2026-12-26"
   },
   {
@@ -9399,7 +9315,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €29 · Airline: FR · Depart: 2027-01-25 · Return: 2027-02-01"
   },
   {
@@ -9420,7 +9336,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T18:57:20.430450",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €45 · Airline: FR · Depart: 2027-02-02 · Return: 2027-02-04"
   },
   {
@@ -9441,7 +9357,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale for nonstop service to Seoul United&#8217;s $933 fare is a regular economy fare with TWO checked bags , normal Read More"
   },
   {
@@ -9462,7 +9378,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Kuala Lumpur Matrix Airfare Search by ITA Software will price this at $691. Use those dates on Singapore Read More"
   },
   {
@@ -9483,7 +9399,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to Hong Kong This is a regular economy fare with one checked bag included. Sample Travel Date: February 9th Read More"
   },
   {
@@ -9504,7 +9420,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "\n\t\n\t\n\t\n\tA good sale to/from Newark The $387 fare is the regular fare which allows advance seat assignments and a normal size carry-on Read More"
   },
   {
@@ -9523,7 +9439,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "When Chase revamped the *csp* last summer, the update came with a new streaming perk: A complimentary year of Apple TV, worth $156 to anyone who would otherwise pay for &#8230; Continued"
   },
   {
@@ -9542,7 +9458,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Chase took a page out of Amex&#8217;s playbook last summer, loading up the new-look *chase sapphire reserve*&#160;with a laundry list of statement credits in an effort to justify the eye-popping &#823"
   },
   {
@@ -9563,7 +9479,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "White-sand beaches, turquoise water and the Indian Ocean just steps away — this is a lovely option if you want the Maldives without paying private-island resort prices. For around €106 per night for t"
   },
   {
@@ -9584,7 +9500,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Great deal for those who'd like to enjoy premium comfort on long-haul routes! The Naples - Dubai part is operated by Flydubai, while the Dubai - Bangkok leg is operated by Emirates, with their impecca"
   },
   {
@@ -9603,7 +9519,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Coinbase is offering a free $25 pokemon pack"
   },
   {
@@ -9622,7 +9538,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Perfectgift.com is offering 10% off sitewide, up to $15 discount. Use code GIFTMORE10 at checkout. Works on lots of popular gift card brands, like Visa, choice, Uber, Home Depot, Instacart, Target and"
   },
   {
@@ -9641,7 +9557,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Bank of America is offering a savings bonus of up to $750"
   },
   {
@@ -9662,7 +9578,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Rove Miles is offering up to a 65% transfer bonus to Turkish Airlines &#038; Japan Airlines. The bonus receive depends on your status with Rove"
   },
   {
@@ -9683,7 +9599,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Turkish Miles&#38;Smiles runs a regular award sale offering 30% off economy flights between Istanbul and many cities worldwide. This month, the sale includes Dallas, Detroit, Houston, and Seattle, so "
   },
   {
@@ -9704,7 +9620,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "For several months, Rakuten has offered rewards for applying for and being approved for the Chase Freedom Unlimited® and INK cards, as well as several different Bank of America cards. Even Citibank is"
   },
   {
@@ -9725,7 +9641,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Rove is running a 12 Days of Rovemas promotion with special offers each day for 12 days. Each day features a new promotion, with boosts on travel, dining, and shopping, plus transfer bonuses and Rove "
   },
   {
@@ -9746,7 +9662,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "A few years ago, IHG bought Iberostar Resorts, a brand that includes many all-inclusive properties, although not all of them are all-inclusive. When I analyzed award redemption rates at the time, I wa"
   },
   {
@@ -9767,7 +9683,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Today&#8217;s Woot Deals Roundup! Prime Members receive free shipping on all orders from Woot. Kitchen: GreenPan x Bobby Flay Smash Burger Press: $11.99 KitchenAid Nonstick 9 Inch Round Cake Pan: $11."
   },
   {
@@ -9786,7 +9702,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Set Of 6 JoyJolt Faye 13oz. Highball Glasses For $12 From Amazon This was selling for $18.99 yesterday and is now the lowest price ever from Amazon. A RATHER CLASSY GLASS: On the surface it may look l"
   },
   {
@@ -9805,7 +9721,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Nordstrom Rack Clear The Rack Sale: Extra 25% Off Clearance! Shoes From $7.49, Designer Brands, And More!  Shop all clearance here, sorted by biggest discount. Nordy Club members can shop the sale now"
   },
   {
@@ -9824,7 +9740,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Update: DEAD! Don’t miss it if this becomes alive again. Sign up for deal notification alerts here!\nThe post Live At 3pm: Verizon Wireless/Fios Customers: Claim A Free $15 Disney Gift Card appeared fi"
   },
   {
@@ -9846,7 +9762,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "JetBlue Sale: Save 20% Off EvenMore, 10% Off BlueFirst, And Fly From 4K Points Each Way! Save 20% in EvenMore cabin with code: DASH20 Save 10% in BlueFirst cabin with code: DASH10 JetBlue says there a"
   },
   {
@@ -9865,7 +9781,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "If you aren&#8217;t aware, IHG Hotels &#38; Resorts has a partnership with Iberostar, a chain known for its all-inclusive properties in Spain, Jamaica, Mexico, and many other destinations. The partner"
   },
   {
@@ -9884,7 +9800,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Beond Airlines has delayed its return again, now targeting March 1, 2027 at best. With unpaid staff and high fuel costs, here's why I'm skeptical it relaunches."
   },
   {
@@ -9905,7 +9821,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "JetBlue now has BlueHouse lounges in New York and Boston. Here's who gets in free, who can buy a pass, and which fares are excluded."
   },
   {
@@ -9926,7 +9842,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Learn how to use Thrifty Traveler to find cheap flights, incredible points and miles deals, track airfare drops and maximize your credit card benefits."
   },
   {
@@ -9945,7 +9861,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Open the Citi Strata Elite before Dec. 31 and use its hotel, Splurge and Blacklane credits twice for up to $1,200 in value, plus a 75,000-point bonus."
   },
   {
@@ -9966,7 +9882,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Save, maximize and earn points and miles on various travel purchases this December"
   },
   {
@@ -9985,7 +9901,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Comparing the Chase Sapphire Reserve and Chase Sapphire Preferred. The Reserve wins for premium travelers while Preferred is a solid earner with great perks."
   },
   {
@@ -10006,7 +9922,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "A Delta Air Lines pilot sent an unusual message to Atlanta Friday morning after a passenger accidentally flushed his wedding ring down the airplane toilet, unsure what the airline’s policy was. Gettin"
   },
   {
@@ -10027,7 +9943,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "The Five Guys restaurants at the Atlanta and Washington Dulles airports were “the highest grossing in the United States.”"
   },
   {
@@ -10048,7 +9964,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "“Hey, somebody’s been in the bathroom quite a while.” Lynette Smith Atuaia says she told a flight attendant that as her Hawaiian Airlines flight from Honolulu to Los Angeles started taxiing Wednesday "
   },
   {
@@ -10069,7 +9985,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "By the time a man's baseball cap goes flying, a woman is already talking about having police meet the aircraft. That's one second into the video of two passengers fighting on board a flight from Color"
   },
   {
@@ -10090,7 +10006,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Bilt will automatically move your card to its new rewards model at renewal, ending 4% Bilt Cash earning unless you choose to keep it. I’ve already changed the setting in the app: preserving the old op"
   },
   {
@@ -10111,7 +10027,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Bank of America has made it easier to refer friends and family members to apply for Alaska Airlines Atmos Rewards cards.\nThe post How to Get Referrals for Alaska Atmos Personal Cards appeared first on"
   },
   {
@@ -10132,52 +10048,8 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "You can earn $5 back when spending $25 or more, and the offer can be used up to three times for a total of $15 in savings.\nThe post Citi Offers: $5 Off $25 on Starbucks Purchase, Up to 3X appeared fir"
-  },
-  {
-    "id": "tp_PRG_MIL_2026-12-31_2027-01-05_50",
-    "route": "PRG → MIL — €50 RT (MW, 2026-12-31 to 2027-01-05)",
-    "type": "flight",
-    "url": "https://www.aviasales.com/search/PRG3112MIL05011?t=FR17987514001798756500000085PRGBGY17991789001799184000000085BGYPRG_4d4950e83ce9507a71bbe471643f9528_4395&search_date=18122026&expected_price_uuid=01a28b76-6cd2-8030-6708-489730403fa9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n_jycz3BEeBdZ7onffxPMg&expected_price_source=share&expected_price_currency=eur&expected_price=50",
-    "source": "Travelpayouts",
-    "score": 5,
-    "tags": [
-      "PRG/VIE/BUD",
-      "PRG_ANY"
-    ],
-    "price": 50,
-    "currency": "€",
-    "savings": 0,
-    "airline": "MW",
-    "dates": "2026-12-31 → 2027-01-05",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Price: €50 · Airline: MW · Depart: 2026-12-31 · Return: 2027-01-05"
-  },
-  {
-    "id": "tp_PRG_BRU_2026-12-20_2027-01-09_65",
-    "route": "PRG → BRU — €65 RT (FR, 2026-12-20 to 2027-01-09)",
-    "type": "flight",
-    "url": "https://www.aviasales.com/search/PRG2012BRU09011?t=FR17977980001797803400000090PRGCRL17995047001799510100000090CRLPRG_c1755440ded2dceab6eea9a459e9dae5_5736&search_date=18122026&expected_price_uuid=01a28aa5-7cd2-8030-60a2-9168070dc18c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S198MILWb--eYSPhUf7Uwg&expected_price_source=share&expected_price_currency=eur&expected_price=65",
-    "source": "Travelpayouts",
-    "score": 5,
-    "tags": [
-      "PRG/VIE/BUD",
-      "PRG_ANY"
-    ],
-    "price": 65,
-    "currency": "€",
-    "savings": 0,
-    "airline": "FR",
-    "dates": "2026-12-20 → 2027-01-09",
-    "grey_zone": false,
-    "approved": false,
-    "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
-    "text": "Price: €65 · Airline: FR · Depart: 2026-12-20 · Return: 2027-01-09"
   },
   {
     "id": "tp_PRG_RMO_2026-12-31_2027-01-01_102",
@@ -10198,7 +10070,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €102 · Airline: W4 · Depart: 2026-12-31 · Return: 2027-01-01"
   },
   {
@@ -10220,7 +10092,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €108 · Airline: FR · Depart: 2026-12-31 · Return: 2027-01-02"
   },
   {
@@ -10242,7 +10114,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €110 · Airline: FR · Depart: 2026-12-24 · Return: 2027-01-04"
   },
   {
@@ -10264,7 +10136,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €59 · Airline: W9 · Depart: 2027-01-15 · Return: 2027-01-24"
   },
   {
@@ -10286,7 +10158,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €27 · Airline: FR · Depart: 2027-02-20 · Return: 2027-02-21"
   },
   {
@@ -10307,7 +10179,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €79 · Airline: FR · Depart: 2026-12-26 · Return: 2027-01-03"
   },
   {
@@ -10328,7 +10200,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €93 · Airline: FR · Depart: 2026-12-21 · Return: 2026-12-24"
   },
   {
@@ -10349,7 +10221,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €116 · Airline: MW · Depart: 2026-12-21 · Return: 2026-12-21"
   },
   {
@@ -10370,7 +10242,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €116 · Airline: VF · Depart: 2026-12-31 · Return: 2027-01-12"
   },
   {
@@ -10391,7 +10263,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €117 · Airline: OS · Depart: 2026-12-31 · Return: 2027-01-08"
   },
   {
@@ -10412,7 +10284,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €118 · Airline: FR · Depart: 2026-12-24 · Return: 2026-12-28"
   },
   {
@@ -10433,7 +10305,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €67 · Airline: FR · Depart: 2027-01-23 · Return: 2027-01-30"
   },
   {
@@ -10454,7 +10326,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €68 · Airline: FR · Depart: 2027-01-21 · Return: 2027-01-23"
   },
   {
@@ -10475,7 +10347,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €69 · Airline: FR · Depart: 2027-01-14 · Return: 2027-01-17"
   },
   {
@@ -10496,7 +10368,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €70 · Airline: FR · Depart: 2027-01-29 · Return: 2027-02-07"
   },
   {
@@ -10517,7 +10389,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €34 · Airline: FR · Depart: 2027-02-13 · Return: 2027-02-15"
   },
   {
@@ -10538,7 +10410,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €51 · Airline: FR · Depart: 2027-02-06 · Return: 2027-02-10"
   },
   {
@@ -10559,7 +10431,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €63 · Airline: FR · Depart: 2027-02-09 · Return: 2027-02-19"
   },
   {
@@ -10580,7 +10452,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €71 · Airline: FR · Depart: 2027-02-01 · Return: 2027-02-03"
   },
   {
@@ -10601,7 +10473,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €79 · Airline: LW · Depart: 2027-02-28 · Return: 2027-03-01"
   },
   {
@@ -10622,7 +10494,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €80 · Airline: MW · Depart: 2027-02-04 · Return: 2027-02-06"
   },
   {
@@ -10643,7 +10515,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €84 · Airline: FR · Depart: 2027-02-05 · Return: 2027-02-06"
   },
   {
@@ -10664,7 +10536,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €88 · Airline: MW · Depart: 2027-02-08 · Return: 2027-02-12"
   },
   {
@@ -10685,7 +10557,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €30 · Airline: W4 · Depart: 2026-12-28 · Return: 2027-01-08"
   },
   {
@@ -10706,7 +10578,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €37 · Airline: FR · Depart: 2026-12-29 · Return: 2027-01-15"
   },
   {
@@ -10727,7 +10599,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €52 · Airline: W4 · Depart: 2026-12-25 · Return: 2027-01-04"
   },
   {
@@ -10748,7 +10620,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €53 · Airline: W4 · Depart: 2026-12-25 · Return: 2027-01-05"
   },
   {
@@ -10769,7 +10641,7 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €56 · Airline: FR · Depart: 2026-12-30 · Return: 2027-01-15"
   },
   {
@@ -10790,7 +10662,135 @@
     "grey_zone": false,
     "approved": false,
     "created_at": "2026-12-18T23:44:00.054861",
-    "last_seen": "2026-12-18T23:44:00.054861",
+    "last_seen": "2026-12-19T05:16:09.645866",
     "text": "Price: €37 · Airline: W6 · Depart: 2027-01-18 · Return: 2027-01-27"
+  },
+  {
+    "id": "rss_grand-hyatt-indian-wells-fine-hotels-resorts-bottom-line-review",
+    "route": "Grand Hyatt Indian Wells (Fine Hotels + Resorts®): Bottom Line Review",
+    "type": "hotel",
+    "url": "https://frequentmiler.com/grand-hyatt-indian-wells-fine-hotels-resorts-bottom-line-review/",
+    "source": "FrequentMiler",
+    "score": 1,
+    "tags": [],
+    "price": 0,
+    "currency": "",
+    "savings": 0,
+    "airline": "",
+    "dates": "",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Earlier this year, I spent a couple of days in the Palm Springs area and had the opportunity to burn some American Express Fine Hotels + Resorts credits at the Grand Hyatt Indian Wells and Thompson Pa"
+  },
+  {
+    "id": "rss_the-2026-bonvoyed-awards-frequent-miler-on-the-air-ep388-12-18-26",
+    "route": "The 2026 Bonvoyed Awards | Frequent Miler on the Air Ep388 | 12-18-26",
+    "type": "flight",
+    "url": "https://frequentmiler.com/the-2026-bonvoyed-awards-frequent-miler-on-the-air-ep388-12-18-26/",
+    "source": "FrequentMiler",
+    "score": 3,
+    "tags": [
+      "Award"
+    ],
+    "price": 0,
+    "currency": "",
+    "savings": 0,
+    "airline": "",
+    "dates": "",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "In today&#8217;s epidose, we&#8217;ll talk about Amex’s AI integration, an opportunity to buy IHG Diamond status, and we&#8217;ll crown the 2026 Bonvoyed of the Year winner. Note: We have an update to"
+  },
+  {
+    "id": "tp_PRG_GDN_2026-12-30_2027-01-11_49",
+    "route": "PRG → GDN — €49 RT (FR, 2026-12-30 to 2027-01-11)",
+    "type": "flight",
+    "url": "https://www.aviasales.com/search/PRG3012GDN11011?t=FR17986170001798621800000080PRGGDN17997066001799711400000080GDNPRG_586690c58dc79772f83da0223e55565e_4352&search_date=19122026&expected_price_uuid=01a28c04-dabb-8031-61cc-8bed714bc373&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6PHZfXpZyLsHeTlo9UqjyA&expected_price_source=share&expected_price_currency=eur&expected_price=49",
+    "source": "Travelpayouts",
+    "score": 5,
+    "tags": [
+      "PRG/VIE/BUD",
+      "PRG_ANY"
+    ],
+    "price": 49,
+    "currency": "€",
+    "savings": 0,
+    "airline": "FR",
+    "dates": "2026-12-30 → 2027-01-11",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Price: €49 · Airline: FR · Depart: 2026-12-30 · Return: 2027-01-11"
+  },
+  {
+    "id": "tp_PRG_MIL_2026-12-31_2027-01-05_56",
+    "route": "PRG → MIL — €56 RT (MW, 2026-12-31 to 2027-01-05)",
+    "type": "flight",
+    "url": "https://www.aviasales.com/search/PRG3112MIL05011?t=FR17987514001798756500000085PRGBGY17991789001799184000000085BGYPRG_4d4950e83ce9507a71bbe471643f9528_5009&search_date=19122026&expected_price_uuid=01a28c03-8f03-8030-2d98-20caae64f9a5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n_jycz3BEeBdZ7onffxPMg&expected_price_source=share&expected_price_currency=eur&expected_price=56",
+    "source": "Travelpayouts",
+    "score": 5,
+    "tags": [
+      "PRG/VIE/BUD",
+      "PRG_ANY"
+    ],
+    "price": 56,
+    "currency": "€",
+    "savings": 0,
+    "airline": "MW",
+    "dates": "2026-12-31 → 2027-01-05",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Price: €56 · Airline: MW · Depart: 2026-12-31 · Return: 2027-01-05"
+  },
+  {
+    "id": "tp_PRG_BRU_2026-12-20_2027-01-09_81",
+    "route": "PRG → BRU — €81 RT (FR, 2026-12-20 to 2027-01-09)",
+    "type": "flight",
+    "url": "https://www.aviasales.com/search/PRG2012BRU09011?t=FR17977980001797803400000090PRGCRL17995047001799510100000090CRLPRG_c1755440ded2dceab6eea9a459e9dae5_7214&search_date=19122026&expected_price_uuid=01a28c03-5068-8031-6849-7d4a5935b626&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S198MILWb--eYSPhUf7Uwg&expected_price_source=share&expected_price_currency=eur&expected_price=81",
+    "source": "Travelpayouts",
+    "score": 5,
+    "tags": [
+      "PRG/VIE/BUD",
+      "PRG_ANY"
+    ],
+    "price": 81,
+    "currency": "€",
+    "savings": 0,
+    "airline": "FR",
+    "dates": "2026-12-20 → 2027-01-09",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Price: €81 · Airline: FR · Depart: 2026-12-20 · Return: 2027-01-09"
+  },
+  {
+    "id": "tp_PRG_ROM_2027-01-20_2027-01-22_53",
+    "route": "PRG → ROM — €53 RT (W4, 2027-01-20 to 2027-01-22)",
+    "type": "flight",
+    "url": "https://www.aviasales.com/search/PRG2001ROM22011?t=W418004371001800444000000115PRGFCO18006390001800645600000110CIAPRG_3043b449434699c4ce38080364a8a4dd_4745&search_date=19122026&expected_price_uuid=01a28c5a-3495-8030-2bef-bc9731062f0c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2bYGazBTYPgcEMnmdoBt7Q&expected_price_source=share&expected_price_currency=eur&expected_price=53",
+    "source": "Travelpayouts",
+    "score": 5,
+    "tags": [
+      "PRG/VIE/BUD",
+      "PRG_ANY"
+    ],
+    "price": 53,
+    "currency": "€",
+    "savings": 0,
+    "airline": "W4",
+    "dates": "2027-01-20 → 2027-01-22",
+    "grey_zone": false,
+    "approved": false,
+    "created_at": "2026-12-19T05:16:09.645866",
+    "last_seen": "2026-12-19T05:16:09.645866",
+    "text": "Price: €53 · Airline: W4 · Depart: 2027-01-20 · Return: 2027-01-22"
   }
 ]
