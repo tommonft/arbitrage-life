@@ -1996,6 +1996,16 @@
         "return": "2027-01-02",
         "airline": "Turkish Airlines",
         "via": "google_flights"
+      },
+      {
+        "date": "2026-12-23T19:43:21.040578",
+        "price": 2714,
+        "currency": "EUR",
+        "route": "PRG→CMB",
+        "depart": "2026-12-23",
+        "return": "2027-01-05",
+        "airline": "flydubai",
+        "via": "google_flights"
       }
     ],
     "last_alert": {
