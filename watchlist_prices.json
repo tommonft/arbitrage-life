@@ -1986,6 +1986,16 @@
         "return": "2026-12-30",
         "airline": "flydubai",
         "via": "google_flights"
+      },
+      {
+        "date": "2026-12-23T12:43:44.006949",
+        "price": 1553,
+        "currency": "EUR",
+        "route": "PRG→CMB",
+        "depart": "2026-12-23",
+        "return": "2027-01-02",
+        "airline": "Turkish Airlines",
+        "via": "google_flights"
       }
     ],
     "last_alert": {
@@ -2133,6 +2143,16 @@
         "depart": "2026-12-23",
         "return": "2026-12-30",
         "airline": "Qatar Airways",
+        "via": "google_flights"
+      },
+      {
+        "date": "2026-12-23T12:44:08.461949",
+        "price": 1369,
+        "currency": "EUR",
+        "route": "VIE→CMB",
+        "depart": "2026-12-23",
+        "return": "2027-01-02",
+        "airline": "Austrian",
         "via": "google_flights"
       }
     ],
